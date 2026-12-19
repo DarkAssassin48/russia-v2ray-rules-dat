@@ -1,0 +1,11 @@
+# Точный состав правил. domain_suffix включает домен и все его поддомены.
+# domain — только точное имя; domain_keyword — фрагмент; domain_regex — регулярное выражение; ip_cidr — сеть.
+# Для логических комбинаций и исключений используйте полный JSON: он сохраняет исходную структуру.
+rules[0]	domain_suffix	ai.meta.com
+rules[0]	domain_suffix	aidemos.meta.com
+rules[0]	domain_suffix	llama.com
+rules[0]	domain_suffix	meta.ai
+rules[0]	domain_suffix	metaaiusercontent.com
+rules[0]	domain_suffix	metaaivm.com
+rules[0]	domain_suffix	muse.ai
+rules[0]	domain_suffix	vibes.ai
