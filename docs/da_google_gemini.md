@@ -1,0 +1,74 @@
+# Google Gemini — домены сервиса
+
+Актуальная категория Google Gemini. Общий набор всех доменов Google доступен отдельно и значительно шире.
+
+Код: `google-gemini`. Тип: **domains**.
+
+Правил: **61**. Точные домены: 31; доменные зоны: 30; фрагменты: 0; regex: 0; IP-сети: 0.
+
+## Полный состав
+
+- [Все адреса в текстовом виде](../details/da_google_gemini.txt)
+- [Полный JSON с исходной логикой](../details/da_google_gemini.json)
+- [Готовый SRS](../custom/google-gemini.srs)
+
+`domain_suffix` охватывает сам домен и все поддомены. Точное правило `domain` охватывает только указанное имя. IP-набор может направлять через VPN несколько сервисов, использующих одну сеть.
+
+## Первые адреса
+
+```text
+domain: aicode.clients.google.com
+domain: aicode.clients6.google.com
+domain: aicode.googleapis.com
+domain: aida.googleapis.com
+domain: aisandbox-pa.googleapis.com
+domain: alkalicore-pa.clients.google.com
+domain: alkalicore-pa.clients6.google.com
+domain: alkalimakersuite-pa.clients.google.com
+domain: alkalimakersuite-pa.clients6.google.com
+domain: alkalimakersuiteapplets.pa.clients.google.com
+domain: alkalimakersuiteapplets.pa.clients6.google.com
+domain: antigravity-pa.googleapis.com
+domain: antigravity.googleapis.com
+domain: antigravity.static.usercontent.goog
+domain: appsgenaiserver-pa.clients.google.com
+domain: appsgenaiserver-pa.clients6.google.com
+domain: appsgenaiserver-pa.googleapis.com
+domain: cloudaicompanion.googleapis.com
+domain: cloudcode-pa.googleapis.com
+domain: daily-cloudcode-pa.googleapis.com
+domain: geller-pa.googleapis.com
+domain: geminiweb-pa.clients.google.com
+domain: geminiweb-pa.clients6.google.com
+domain: generativelanguage.googleapis.com
+domain: labstailwind.pa.googleapis.com
+domain: notebooklm-pa.googleapis.com
+domain: notebooklm.googleapis.com
+domain: proactivebackend-pa.googleapis.com
+domain: robinfrontend-pa.googleapis.com
+domain: webchannel-alkalimakersuite-pa.clients.google.com
+domain: webchannel-alkalimakersuite-pa.clients6.google.com
+domain_suffix: ai.dev
+domain_suffix: ai.google.dev
+domain_suffix: ai.studio
+domain_suffix: aistudio.google.com
+domain_suffix: antigravity-unleash.goog
+domain_suffix: antigravity.google
+domain_suffix: antigravity.google.com
+domain_suffix: bard.google.com
+domain_suffix: deepmind.com
+domain_suffix: deepmind.google
+domain_suffix: flow.google
+domain_suffix: flow.google.com
+domain_suffix: g.ai
+domain_suffix: gemini.google
+domain_suffix: gemini.google.com
+domain_suffix: gemini.gstatic.com
+domain_suffix: gemma.ai
+domain_suffix: generativeai.google
+domain_suffix: jules.google
+```
+
+Полный перечень без сокращений доступен по ссылкам выше.
+
+По умолчанию выключен. Добавление каталога само по себе не включает маршрут.
