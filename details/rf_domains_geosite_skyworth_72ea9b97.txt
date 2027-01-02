@@ -1,0 +1,10 @@
+# Точный состав правил. domain_suffix включает домен и все его поддомены.
+# domain — только точное имя; domain_keyword — фрагмент; domain_regex — регулярное выражение; ip_cidr — сеть.
+# Для логических комбинаций и исключений используйте полный JSON: он сохраняет исходную структуру.
+rules[0]	domain_suffix	coocaa.com
+rules[0]	domain_suffix	coocaatv.com
+rules[0]	domain_suffix	skyworth.com
+rules[0]	domain_suffix	skyworthbox.com
+rules[0]	domain_suffix	skyworthdigital.com
+rules[0]	domain_suffix	skyworthiot.com
+rules[0]	domain_suffix	xiaopaitech.com

@@ -1,0 +1,14 @@
+# Точный состав правил. domain_suffix включает домен и все его поддомены.
+# domain — только точное имя; domain_keyword — фрагмент; domain_regex — регулярное выражение; ip_cidr — сеть.
+# Для логических комбинаций и исключений используйте полный JSON: он сохраняет исходную структуру.
+rules[0]	domain_suffix	roborock.cn
+rules[0]	domain_suffix	roborock.com
+rules[0]	domain_suffix	roborock.com.ru
+rules[0]	domain_suffix	roborock.com.tw
+rules[0]	domain_suffix	roborock.com.ua
+rules[0]	domain_suffix	roborock.jp
+rules[0]	domain_suffix	roborock.sg
+rules[0]	domain_suffix	roborock.tw
+rules[0]	domain_suffix	rockrobo.cn
+rules[0]	domain_suffix	rockrobo.com
+rules[0]	domain_suffix	rockrobo.net

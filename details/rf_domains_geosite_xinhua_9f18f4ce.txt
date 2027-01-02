@@ -1,0 +1,12 @@
+# Точный состав правил. domain_suffix включает домен и все его поддомены.
+# domain — только точное имя; domain_keyword — фрагмент; domain_regex — регулярное выражение; ip_cidr — сеть.
+# Для логических комбинаций и исключений используйте полный JSON: он сохраняет исходную структуру.
+rules[0]	domain_suffix	cnfin.com
+rules[0]	domain_suffix	mcndata.cn
+rules[0]	domain_suffix	news.cn
+rules[0]	domain_suffix	newscdn.cn
+rules[0]	domain_suffix	newsimg.cn
+rules[0]	domain_suffix	shuwen.com
+rules[0]	domain_suffix	xinhuanet.com
+rules[0]	domain_suffix	xinhuaxmt.com
+rules[0]	domain_suffix	xinhuazhiyun.com
